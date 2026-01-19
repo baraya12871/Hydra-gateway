@@ -1,0 +1,11 @@
+services:
+  hydra:
+    build: .
+    container_name: hydra-gateway
+    restart: always
+    ports:
+      - "8099:8099"
+    volumes:
+      - ./keys.json:/app/keys.json
+    environment:
+      - PORT=8099

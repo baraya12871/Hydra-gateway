@@ -1,0 +1,15 @@
+{
+  "gemini": [
+    "YOUR_GEMINI_API_KEY_1",
+    "YOUR_GEMINI_API_KEY_2",
+    "YOUR_GEMINI_API_KEY_3"
+  ],
+  "anthropic": [
+    "YOUR_ANTHROPIC_API_KEY_1",
+    "YOUR_ANTHROPIC_API_KEY_2"
+  ],
+  "openai": [
+    "YOUR_OPENAI_API_KEY_1",
+    "YOUR_OPENAI_API_KEY_2"
+  ]
+}
